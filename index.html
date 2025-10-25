@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Speed Test</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet"></head>
+<body>
+
+    <div class="container">
+        <h1 class="title">Typing Speed Test</h1>
+        <div class="card">
+            <div class="controls">
+                <button id="backBtn" class="btn icon-btn back-btn" title="Go Back">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M15 18l-6-6 6-6"/>
+                    </svg>
+                    <span class="back-text">Back</span>
+                </button>
+                <button id="soundToggleBtn" class="btn icon-btn" title="Toggle Sound">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="sound-off">
+                        <path d="M11 5L6 9H2v6h4l5 4V5z"/>
+                        <line x1="23" y1="9" x2="17" y2="15"/>
+                        <line x1="17" y1="9" x2="23" y2="15"/>
+                    </svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="sound-on hide">
+                        <path d="M11 5L6 9H2v6h4l5 4V5z"/>
+                        <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+                        <path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
+                    </svg>
+                </button>
+            </div>
+            <textarea id="inputText" placeholder="Paste or type your text here to begin..." rows="3"></textarea>
+            <button id="startBtn" class="btn primary-btn">Start Test</button>
+
+            <pre id="displayArea" class="hide"></pre>
+
+            <div id="results" class="hide">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-label">Time</div>
+                        <div class="stat-value"><span id="time">0</span>s</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-label">WPM</div>
+                        <div class="stat-value"><span id="wpm">0</span></div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-label">Accuracy</div>
+                        <div class="stat-value"><span id="accuracy">0</span>%</div>
+                    </div>
+                </div>
+                <button id="restartBtn" class="btn secondary-btn">Try Again</button>
+            </div>
+        </div>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
